@@ -180,9 +180,9 @@
             <Icon name="clock" />{t('recurring.pendingOne', pendingText(only))}
           </p>
           <div class="btn-group">
-            <button class="btn btn--ghost" type="button" onclick={() => skip(only)}
-              >{t('recurring.skip')}</button
-            >
+            <button class="btn btn--ghost" type="button" onclick={() => skip(only)}>
+              {t('recurring.skip')}
+            </button>
             <button class="btn btn--primary" type="button" onclick={() => confirm(only)}>
               <Icon name="check" />{t('recurring.confirm')}
             </button>

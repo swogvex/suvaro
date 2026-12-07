@@ -207,12 +207,13 @@
                   </span>
                   <span class="search__text">
                     <span class="search__name">
-                      {#each highlight(result.name) as part, i (i)}{#if part.match}<mark>{part.text}</mark
-                          >{:else}{part.text}{/if}{/each}
+                      {#each highlight(result.name) as part, i (i)}{#if part.match}<mark>
+                            {part.text}
+                          </mark>{:else}{part.text}{/if}{/each}
                     </span>
-                    <span class="search__meta"
-                      >{shortDate(result.movement.date, locale)}{category ? ` · ${category.name}` : ''}</span
-                    >
+                    <span class="search__meta">
+                      {shortDate(result.movement.date, locale)}{category ? ` · ${category.name}` : ''}
+                    </span>
                   </span>
                   <span class="search__amount num">{movementAmount(result.movement, locale, currency)}</span>
                 </div>
@@ -235,12 +236,13 @@
                   onkeydown={() => undefined}
                   onpointermove={() => (active = index)}
                 >
-                  <span class="cat-tile cat-tile--sm" data-color="5" aria-hidden="true"
-                    ><Icon name="shield" /></span
-                  >
+                  <span class="cat-tile cat-tile--sm" data-color="5" aria-hidden="true">
+                    <Icon name="shield" />
+                  </span>
                   <span class="search__name">
-                    {#each highlight(result.label) as part, i (i)}{#if part.match}<mark>{part.text}</mark
-                        >{:else}{part.text}{/if}{/each}
+                    {#each highlight(result.label) as part, i (i)}{#if part.match}<mark>
+                          {part.text}
+                        </mark>{:else}{part.text}{/if}{/each}
                   </span>
                 </div>
               {/if}

@@ -200,8 +200,10 @@
               class="btn btn--ghost"
               type="button"
               disabled={!ready}
-              onclick={() => goTo(monthOf(today))}>{t('calendar.current')}</button
+              onclick={() => goTo(monthOf(today))}
             >
+              {t('calendar.current')}
+            </button>
           {/if}
           <button
             class="icon-btn"
@@ -227,9 +229,9 @@
       {#if failed}
         <div class="calendar__error" role="alert">
           <p>{t('movements.errorLoad')}</p>
-          <button class="btn btn--secondary" type="button" onclick={() => load()}
-            >{t('movements.retry')}</button
-          >
+          <button class="btn btn--secondary" type="button" onclick={() => load()}>
+            {t('movements.retry')}
+          </button>
         </div>
       {/if}
 

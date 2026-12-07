@@ -42,8 +42,10 @@
     dominant-baseline="central"
     font-size={fontSize}
     textLength={squeeze}
-    lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}>{pct} %</text
+    lengthAdjust={squeeze ? 'spacingAndGlyphs' : undefined}
   >
+    {pct} %
+  </text>
 </svg>
 
 <style>
