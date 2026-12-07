@@ -27,7 +27,7 @@
   "dependencies": {
     "@astrojs/svelte": "^9.1.6",
     "@astrojs/vercel": "^11.0.22",
-    "@better-auth/passkey": "1.7.18",
+    "@better-auth/passkey": "1.7.29",
     "@libsql/client": "^0.18.0",
     "astro": "^7.4.14",
     "better-auth": "1.7.29",
