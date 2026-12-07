@@ -30,7 +30,7 @@
     "@better-auth/passkey": "1.7.18",
     "@libsql/client": "^0.18.0",
     "astro": "^7.4.14",
-    "better-auth": "1.7.23",
+    "better-auth": "1.7.29",
     "drizzle-orm": "^0.45.4",
     "svelte": "^5.60.2",
     "zod": "^4.6.7"
@@ -38,9 +38,9 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@astrojs/node": "^11.1.15",
-    "@axe-core/playwright": "^4.14.0",
-    "@lhci/cli": "^0.16.0",
-    "@playwright/test": "^1.65.0",
+    "@axe-core/playwright": "^4.14.1",
+    "@lhci/cli": "^0.16.1",
+    "@playwright/test": "^1.65.2",
     "drizzle-kit": "^0.31.11",
     "eslint": "^10.16.0",
     "eslint-plugin-astro": "^3.2.3",
@@ -50,6 +50,6 @@
     "prettier-plugin-svelte": "^4.2.0",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.74.0",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
