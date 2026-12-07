@@ -9,8 +9,13 @@ minimumReleaseAgeExclude:
 
 overrides:
   '@vercel/routing-utils>path-to-regexp': ^6.3.0
-  '@vercel/nft>glob': ^14.0.2
-  minimatch@>=7 <11.0.1: ^11.0.1
+  '@vercel/nft>glob': ^14.0.6
+  # tar <8: GHSA-25mm-r35j-6hgm / GHSA-mhqm-9wj8-w7r4; 8.x keeps the CJS tar.extract/create API node-pre-gyp uses.
+  '@mapbox/node-pre-gyp>tar': 8.1.3
+  # cross-spawn <7.1.1 (via @vercel/oidc) and ws <8.23.0 (via @libsql/isomorphic-ws): same-major patch releases.
+  'cross-spawn@>=7 <7.1.1': ^7.1.1
+  'ws@>=8 <8.23.0': ^8.23.0
+  minimatch@>=7 <11.0.8: ^11.0.8
   # GHSA-67mh-4wv8-2f99: drizzle-kit's legacy loader (@esbuild-kit/core-utils, unmaintained) pins esbuild 0.18.
   '@esbuild-kit/core-utils>esbuild': ^0.25.0
   # Compatibility: keep the emnapi runtime on the same release line as @emnapi/core (a 2.0 beta breaks astro check).
