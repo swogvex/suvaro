@@ -220,9 +220,9 @@
   {:else if failed === 'first'}
     <div class="state card" role="alert">
       <p>{t('movements.errorLoad')}</p>
-      <button class="btn btn--secondary" type="button" onclick={() => loadFirst()}
-        >{t('movements.retry')}</button
-      >
+      <button class="btn btn--secondary" type="button" onclick={() => loadFirst()}>
+        {t('movements.retry')}
+      </button>
     </div>
   {:else if groups.length === 0}
     {#if filtered}
@@ -289,9 +289,9 @@
       {:else if failed === 'more'}
         <div class="state" role="alert">
           <p>{t('movements.errorLoad')}</p>
-          <button class="btn btn--secondary" type="button" onclick={() => loadMore()}
-            >{t('movements.retry')}</button
-          >
+          <button class="btn btn--secondary" type="button" onclick={() => loadMore()}>
+            {t('movements.retry')}
+          </button>
         </div>
       {:else if next === null}
         <p class="more__text">{t('movements.end')}</p>

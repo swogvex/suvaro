@@ -61,9 +61,9 @@
     <section class="hero-card global" aria-labelledby="global-title">
       <h3 id="global-title" class="global__title">{t('plan.globalTitle')}</h3>
       <p class="global__amounts">
-        <span class="num global__spent"
-          >{t('plan.globalSpent', { spent: money(global.spentCents), limit: money(global.limitCents) })}</span
-        >
+        <span class="num global__spent">
+          {t('plan.globalSpent', { spent: money(global.spentCents), limit: money(global.limitCents) })}
+        </span>
         <span class="num global__pct">{global.pct} %</span>
       </p>
       <progress

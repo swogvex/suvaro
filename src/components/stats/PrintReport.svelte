@@ -101,9 +101,9 @@
         {#each ordered as movement (movement.id)}
           <tr>
             <th scope="row">{shortDate(movement.date, locale)}</th>
-            <td class="print-report__text"
-              >{movement.type === 'income' ? t('stats.income') : categoryName(movement.categoryId)}</td
-            >
+            <td class="print-report__text">
+              {movement.type === 'income' ? t('stats.income') : categoryName(movement.categoryId)}
+            </td>
             <td class="print-report__text">{movement.note}</td>
             <td>{signed(movement.type === 'income' ? movement.amountCents : -movement.amountCents)}</td>
           </tr>

@@ -284,13 +284,13 @@
 
       <div class="btn-group filters__actions">
         {#if hasFilters(filters)}
-          <button class="btn btn--ghost" type="button" onclick={() => onchange(emptyFilters)}
-            >{t('filters.clear')}</button
-          >
+          <button class="btn btn--ghost" type="button" onclick={() => onchange(emptyFilters)}>
+            {t('filters.clear')}
+          </button>
         {/if}
-        <button class="btn btn--primary" type="button" onclick={() => (open = false)}
-          >{t('filters.done')}</button
-        >
+        <button class="btn btn--primary" type="button" onclick={() => (open = false)}>
+          {t('filters.done')}
+        </button>
       </div>
     </section>
   {/if}

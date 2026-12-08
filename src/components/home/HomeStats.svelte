@@ -74,9 +74,9 @@
       {money(figures.savingsCents)}
     </p>
     {#if figures.incomeCents > 0}
-      <span class="badge"
-        >{t('home.ofIncome', { pct: percent(figures.savingsCents, figures.incomeCents) })}</span
-      >
+      <span class="badge">
+        {t('home.ofIncome', { pct: percent(figures.savingsCents, figures.incomeCents) })}
+      </span>
     {/if}
   </li>
 </ul>
