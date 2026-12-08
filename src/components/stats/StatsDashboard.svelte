@@ -424,12 +424,12 @@
       >
         {#snippet legend()}
           <p class="legend">
-            <span class="legend__item"
-              ><span class="legend__key legend__key--current"></span>{t('stats.thisPeriod')}</span
-            >
-            <span class="legend__item"
-              ><span class="legend__key legend__key--previous"></span>{previousLegend}</span
-            >
+            <span class="legend__item">
+              <span class="legend__key legend__key--current"></span>{t('stats.thisPeriod')}
+            </span>
+            <span class="legend__item">
+              <span class="legend__key legend__key--previous"></span>{previousLegend}
+            </span>
           </p>
         {/snippet}
         {#snippet chart()}
@@ -530,11 +530,11 @@
             <tbody>
               {#each data.savings as point (point.start)}
                 <tr>
-                  <th scope="row"
-                    >{byDay
+                  <th scope="row">
+                    {byDay
                       ? dayMonth(point.start, locale)
-                      : `${dayMonth(point.start, locale)} – ${dayMonth(point.end, locale)}`}</th
-                  >
+                      : `${dayMonth(point.start, locale)} – ${dayMonth(point.end, locale)}`}
+                  </th>
                   <td class="num">{money(point.cents)}</td>
                 </tr>
               {/each}

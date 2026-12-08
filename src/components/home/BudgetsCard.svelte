@@ -37,9 +37,9 @@
   <div class="budgets__head">
     <h2 id="budgets-title">{t('home.budgetsTitle')}</h2>
     {#if risks.length > 0}
-      <span class="badge badge--warning"
-        ><Icon name="alert" />{t('home.budgetsAtRisk', { n: risks.length })}</span
-      >
+      <span class="badge badge--warning">
+        <Icon name="alert" />{t('home.budgetsAtRisk', { n: risks.length })}
+      </span>
     {/if}
   </div>
 

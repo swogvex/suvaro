@@ -168,9 +168,9 @@
     {#each rows as row (row.id)}
       <li>
         <button class="category" type="button" data-id={row.id} onclick={() => open(row)}>
-          <span class="cat-tile" data-color={row.color} aria-hidden="true"
-            ><Icon name={row.icon as IconName} /></span
-          >
+          <span class="cat-tile" data-color={row.color} aria-hidden="true">
+            <Icon name={row.icon as IconName} />
+          </span>
           <span class="visually-hidden">{t('categories.edit')}</span>
           <span class="category__text">
             <span class="category__name">{row.name}</span>
