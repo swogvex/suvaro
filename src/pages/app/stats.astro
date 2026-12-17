@@ -26,6 +26,8 @@ const messages = pickMessages(context.locale, ['stats.', 'app.stats', 'movements
 ---
 
 <AppLayout title={t('app.stats')} section="stats">
+  <!-- First paint waits until the dashboard is parsed: the island's props come before it in the HTML. -->
+  <link slot="head" rel="expect" href="#stats-dashboard" blocking="render" />
   <StatsDashboard
     client:load
     initial={initial}

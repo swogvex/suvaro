@@ -21,6 +21,8 @@ const messages = pickMessages(context.locale, ['plan.', 'app.plan', 'movements.n
 ---
 
 <AppLayout title={t('app.plan')} section="plan">
+  <!-- First paint waits until the dashboard is parsed: the island's props come before it in the HTML. -->
+  <link slot="head" rel="expect" href="#plan-dashboard" blocking="render" />
   <PlanDashboard
     client:load
     initial={initial}

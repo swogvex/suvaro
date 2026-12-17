@@ -294,7 +294,7 @@
   );
 </script>
 
-<div class="stats" data-print-hide>
+<div id="stats-dashboard" class="stats" data-print-hide>
   <header class="stats__head">
     <h1>{t('app.stats')}</h1>
     <ExportMenu period={dataLabel} disabled={!hydrated || loading} onCsv={downloadCsv} onPrint={print} {t} />

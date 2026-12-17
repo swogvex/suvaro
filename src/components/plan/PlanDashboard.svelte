@@ -306,7 +306,7 @@
   }
 </script>
 
-<div class="plan" data-view={view}>
+<div id="plan-dashboard" class="plan" data-view={view}>
   <header class="plan__head">
     <div class="plan__intro">
       <h1>{t('app.plan')}</h1>

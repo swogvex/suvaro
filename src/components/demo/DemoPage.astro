@@ -54,6 +54,10 @@ const section = view.startsWith('movements') ? 'movements' : (view as 'stats' | 
 ---
 
 <DemoLayout title={titles[view]} section={section} state={state} view={view}>
+  <!-- First paint waits until the dashboard is parsed: the island's props come before it in the HTML. -->
+  {(view === 'stats' || view === 'plan') && (
+    <link slot="head" rel="expect" href={`#${view}-dashboard`} blocking="render" />
+  )}
   {view === 'movements' && (
     <>
       <MovementsHead
