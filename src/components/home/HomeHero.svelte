@@ -59,7 +59,7 @@
   });
 </script>
 
-<section class="hero-card hero" aria-labelledby="hero-title">
+<section id="home-hero" class="hero-card hero" aria-labelledby="hero-title">
   <span class="hero__dot hero__dot--butter" aria-hidden="true"></span>
   <span class="hero__dot hero__dot--peach" aria-hidden="true"></span>
   <span class="hero__dot hero__dot--accent" aria-hidden="true"></span>

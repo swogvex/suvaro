@@ -24,6 +24,8 @@ const cycleChoice =
 ---
 
 <DemoLayout title={t('app.home')} section="home" state={state} view="">
+  <!-- First paint waits until the hero is parsed: the island's props come before it in the HTML. -->
+  <link slot="head" rel="expect" href="#home-hero" blocking="render" />
   {cycleChoice && (
     <HomeDashboard
       client:load
