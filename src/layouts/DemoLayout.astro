@@ -52,6 +52,7 @@ const stateJson = JSON.stringify(state).replace(/</g, '\u003c');
 >
   <Fragment slot="head">
     <script is:inline set:html={demoQueueScript} />
+    <slot name="head" />
   </Fragment>
   <AppShell locale={locale} section={section} avatar="leaf" context={context} searchable={searchable}>
     <div class="banner banner--demo" slot="banner" data-demo-prefix={demoPrefix[locale]}>
