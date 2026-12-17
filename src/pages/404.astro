@@ -8,9 +8,15 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import Button from '../components/ui/Button.astro';
 import Logo from '../components/ui/Logo.astro';
 import { otherLocale, useTranslations } from '../i18n';
+import { routeKind } from '../lib/request-guards';
 import { appPaths, homePath, localeFromPath } from '../lib/routes';
 
 export const prerender = false;
+
+// Public 404s depend only on the path: let Vercel's CDN answer repeat bot probes. App 404s stay `no-store`.
+if (routeKind(Astro.url.pathname) === 'public') {
+  Astro.response.headers.set('Vercel-CDN-Cache-Control', 'max-age=86400');
+}
 
 const locale = localeFromPath(Astro.url.pathname);
 const t = useTranslations(locale);

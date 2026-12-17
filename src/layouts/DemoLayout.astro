@@ -36,6 +36,9 @@ const context = {
   categories: categoryOptions(state),
 };
 const searchable = [{ label: t('app.settings'), href: demoPath(locale, 'settings') }];
+// Same page for everyone in a time zone (no user data): Vercel's CDN keeps it 10 min per zone, browsers don't.
+Astro.response.headers.set('Vercel-CDN-Cache-Control', 'max-age=600');
+Astro.response.headers.set('Vary', 'X-Vercel-IP-Timezone');
 // `<` escaped so the JSON can never close its <script> element.
 const stateJson = JSON.stringify(state).replace(/</g, '\u003c');
 ---
